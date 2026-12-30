@@ -30,7 +30,6 @@
       align-items: center;
       justify-content: center;
       padding: 24px 16px 40px;
-      /* 새해 첫 일출 느낌의 따뜻한 그라데이션 배경 */
       background: linear-gradient(180deg, #ff9a6c 0%, #ffd099 35%, #fff5e6 75%, #fde8d0 100%);
       color: #2c221e;
     }
@@ -62,7 +61,6 @@
       color: #fff8e7;
       text-align: center;
       padding: 16px 20px;
-      position: relative;
     }
 
     .top-badge {
@@ -85,7 +83,6 @@
       letter-spacing: -0.3px;
     }
 
-    /* GIF 이미지 영역 */
     .gif-wrapper {
       padding: 18px 18px 8px;
       background: #fffcf7;
@@ -98,7 +95,6 @@
       border: 2px solid #f0d5a8;
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
       background: #1d1512;
-      position: relative;
     }
 
     .gif-frame img {
@@ -116,7 +112,6 @@
       font-weight: 500;
     }
 
-    /* 본문 인사말 영역 */
     .message-box {
       padding: 20px 26px 28px;
       text-align: center;
@@ -201,7 +196,7 @@
     }
   </style>
 
-  <!-- ① </head> 바로 윗줄 카카오 SDK (수정 없음) -->
+  <!-- ① </head> 바로 윗줄 카카오 SDK -->
   <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js"
     integrity="sha384-v6JKY3z4FUkWq21oZDHZe74YvuPk/WUrVLrDHTBojHXClOSa3iXy7sCXPY1jkFbj"
     crossorigin="anonymous"></script>
@@ -214,7 +209,6 @@
       <h1 class="top-title">정미년 새해 복 많이 받으세요</h1>
     </header>
 
-    <!-- 같은 DSTP_FC 저장소에 newyear.gif 파일 업로드 필요 -->
     <section class="gif-wrapper">
       <div class="gif-frame">
         <img id="newYearGif" src="./newyear.gif" alt="덕산테코피아 2027 정미년 복주머니 연하장 애니메이션" />
@@ -250,7 +244,7 @@
   </main>
 
   <div class="share-area">
-    <!-- ② </body> 바로 윗줄 카카오톡 보내기 버튼 및 스크립트 -->
+    <!-- ② </body> 바로 윗줄 카카오톡 보내기 버튼 -->
     <button onclick="sendNewYearCard()" style="display:block; margin:20px auto; padding:12px 24px; background:#FEE500; border:none; border-radius:8px; font-weight:bold; font-size:16px; cursor:pointer;">
       카카오톡으로 연하장 보내기
     </button>
@@ -258,7 +252,6 @@
   </div>
 
   <script>
-    // GIF 처음부터 다시 재생하는 함수
     function replayGif() {
       const gif = document.getElementById('newYearGif');
       const baseSrc = gif.src.split('?')[0];
@@ -267,8 +260,8 @@
   </script>
 
   <script>
-    // ★ 1. 1단계에서 복사한 내 JavaScript 키 (작은따옴표 유지!)
-    Kakao.init('여기에_복사한_JavaScript_키_붙여넣기');
+    // ★ 1. JavaScript 키 반영 완료
+    Kakao.init('9457a7e0973c3f7e9dae5dcf5db918e3');
 
     function sendNewYearCard() {
       Kakao.Share.sendDefault({
@@ -278,10 +271,10 @@
           title: '2027년 새해 복 많이 받으세요!',
           // ★ 3. 카톡 카드 짧은 인사말
           description: '마음을 담은 새해 연하장이 도착했습니다. 눌러서 열어보세요.',
-          // ★ 4. 카톡 카드에 크게 보일 대표 그림 주소 (실제 올린 파일명과 일치해야 함)
+          // ★ 4. 카톡 카드 대표 이미지 주소
           imageUrl: 'https://kjinicap2-art.github.io/DSTP_FC/대표사진.jpg',
           link: {
-            // ★ 5. 실제 연하장이 열리는 전체 주소 (4곳 반영 완료)
+            // ★ 5. 실제 연하장이 열리는 전체 주소
             mobileWebUrl: 'https://kjinicap2-art.github.io/DSTP_FC/',
             webUrl: 'https://kjinicap2-art.github.io/DSTP_FC/'
           }
