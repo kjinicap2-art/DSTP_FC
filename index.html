@@ -7,7 +7,7 @@
   <title>2027 정미년 새해 연하장 | 덕산테코피아</title>
 
   <meta property="og:title" content="2027년 정미년 새해 복 많이 받으세요!" />
-  <meta property="og:description" content="덕산테코피아가 전하는 새해 연하장이 도착했습니다. 눌러서 열어보세요." />
+  <meta property="og:description" content="덕산테코피아가 전하는 정미년 새해 연하장이 도착했습니다. 눌러서 열어보세요." />
   <meta property="og:url" content="https://kjinicap2-art.github.io/DSTP/" />
 
   <!-- 웹폰트 -->
@@ -29,63 +29,52 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 20px 14px 40px;
-      background: linear-gradient(180deg, #ff9a6c 0%, #ffd099 35%, #fff5e6 75%, #fde8d0 100%);
-      color: #2c221e;
+      padding: 16px 12px 36px;
+      background: linear-gradient(180deg, #070d1c 0%, #101f3b 48%, #1a2a47 100%);
+      color: #f4efe6;
     }
 
     .card-container {
       width: 100%;
-      max-width: 460px;
-      background: rgba(255, 255, 255, 0.95);
+      max-width: 520px;
+      background: rgba(15, 24, 44, 0.96);
       border-radius: 24px;
-      box-shadow: 0 20px 50px rgba(160, 70, 30, 0.18);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
       overflow: hidden;
-      border: 1.5px solid rgba(212, 160, 86, 0.45);
+      border: 1.5px solid rgba(230, 188, 102, 0.48);
     }
 
     .top-banner {
-      background: linear-gradient(135deg, #b8292f 0%, #e04f3e 100%);
-      color: #fff8e7;
+      background: linear-gradient(135deg, #1b2847 0%, #111b33 100%);
+      border-bottom: 1px solid rgba(230, 188, 102, 0.28);
+      color: #fff6df;
       text-align: center;
-      padding: 16px 20px;
-    }
-
-    .top-badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      background: rgba(255, 232, 173, 0.2);
-      border: 1px solid rgba(255, 232, 173, 0.55);
-      color: #ffe8ad;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 8px;
+      padding: 14px 16px;
     }
 
     .top-title {
       font-family: 'Noto Serif KR', serif;
-      font-size: 22px;
+      font-size: clamp(20px, 5vw, 23px);
       font-weight: 700;
       letter-spacing: -0.3px;
+      text-shadow: 0 2px 10px rgba(255, 210, 120, 0.25);
     }
 
-    /* 자체 애니메이션 무대 (외부 GIF 불필요) */
+    /* 비중을 키운 메인 애니메이션 무대 */
     .stage-wrapper {
-      padding: 16px 16px 8px;
-      background: #fffcf7;
+      padding: 10px 10px 6px;
+      background: #0d1629;
     }
 
     .anim-stage {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 10;
+      aspect-ratio: 4 / 3;
       border-radius: 16px;
       overflow: hidden;
-      border: 2px solid #f0d5a8;
-      box-shadow: 0 8px 22px rgba(120, 60, 20, 0.15);
-      background: #ffcf8b;
+      border: 2px solid rgba(230, 188, 102, 0.55);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      background: #081020;
       cursor: pointer;
       user-select: none;
       touch-action: manipulation;
@@ -93,15 +82,15 @@
     }
 
     .anim-stage.shake {
-      animation: stageShake 0.32s ease-out;
+      animation: stageShake 0.34s ease-out;
     }
 
     @keyframes stageShake {
       0%   { transform: translate(0, 0); }
-      20%  { transform: translate(-6px, 4px); }
-      40%  { transform: translate(6px, -4px); }
-      60%  { transform: translate(-4px, -2px); }
-      80%  { transform: translate(3px, 2px); }
+      20%  { transform: translate(-7px, 4px); }
+      40%  { transform: translate(7px, -4px); }
+      60%  { transform: translate(-4px, -3px); }
+      80%  { transform: translate(4px, 2px); }
       100% { transform: translate(0, 0); }
     }
 
@@ -122,164 +111,149 @@
       z-index: 4;
     }
 
-    /* 충격 섬광 효과 */
+    /* 타격 섬광 */
     .impact-flash {
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at 45% 55%, rgba(255, 255, 240, 0.95) 0%, rgba(255, 210, 90, 0.7) 40%, rgba(255, 140, 40, 0) 75%);
+      background: radial-gradient(circle at 47% 55%, rgba(255, 255, 240, 0.96) 0%, rgba(255, 214, 102, 0.72) 38%, rgba(255, 110, 60, 0) 76%);
       opacity: 0;
       pointer-events: none;
       z-index: 5;
     }
 
     .impact-flash.active {
-      animation: flashPop 0.45s ease-out forwards;
+      animation: flashPop 0.48s ease-out forwards;
     }
 
     @keyframes flashPop {
-      0%   { opacity: 0; transform: scale(0.5); }
-      25%  { opacity: 1; transform: scale(1.15); }
-      100% { opacity: 0; transform: scale(1.4); }
+      0%   { opacity: 0; transform: scale(0.45); }
+      22%  { opacity: 1; transform: scale(1.18); }
+      100% { opacity: 0; transform: scale(1.45); }
     }
 
-    /* 타격 후 나타나는 연하장 팝업 카드 */
+    /* 타격 후 나타나는 연하장 카드 */
     .reveal-card {
       position: absolute;
-      inset: 14px;
+      inset: 16px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      background: linear-gradient(145deg, rgba(255, 251, 240, 0.96), rgba(255, 239, 214, 0.95));
-      border: 2.5px solid #d49b42;
-      border-radius: 14px;
-      box-shadow: 0 12px 30px rgba(130, 50, 15, 0.28), inset 0 0 0 3px rgba(212, 155, 66, 0.25);
-      padding: 14px 16px;
+      background: linear-gradient(155deg, rgba(16, 26, 50, 0.94), rgba(40, 20, 32, 0.93));
+      border: 2.5px solid #e6b85c;
+      border-radius: 16px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55), inset 0 0 0 3px rgba(230, 188, 92, 0.24);
+      padding: 18px 16px;
       z-index: 6;
       opacity: 0;
-      transform: scale(0.35) rotate(-4deg);
+      transform: scale(0.32) rotate(-3deg);
       pointer-events: none;
     }
 
     .reveal-card.show {
-      animation: cardPopIn 0.7s cubic-bezier(0.18, 1.25, 0.4, 1) forwards;
+      animation: cardPopIn 0.72s cubic-bezier(0.18, 1.25, 0.4, 1) forwards;
     }
 
     @keyframes cardPopIn {
-      0%   { opacity: 0; transform: scale(0.35) rotate(-4deg); }
-      70%  { opacity: 1; transform: scale(1.04) rotate(1deg); }
+      0%   { opacity: 0; transform: scale(0.32) rotate(-3deg); }
+      70%  { opacity: 1; transform: scale(1.04) rotate(0.8deg); }
       100% { opacity: 1; transform: scale(1) rotate(0deg); }
     }
 
     .reveal-pill {
       display: inline-block;
-      background: #c5302a;
-      color: #fff4d2;
-      font-size: 11px;
+      background: linear-gradient(135deg, #d63636, #a31d1d);
+      color: #fff3d1;
+      border: 1px solid rgba(255, 224, 145, 0.55);
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 1px;
-      padding: 3px 11px;
+      padding: 4px 14px;
       border-radius: 999px;
-      margin-bottom: 6px;
+      margin-bottom: 10px;
     }
 
     .reveal-main {
       font-family: 'Noto Serif KR', serif;
-      font-size: clamp(19px, 5vw, 25px);
+      font-size: clamp(22px, 6vw, 29px);
       font-weight: 900;
-      color: #9e1f1c;
-      line-height: 1.25;
-      margin-bottom: 5px;
+      color: #ffe699;
+      line-height: 1.3;
+      margin-bottom: 8px;
+      text-shadow: 0 2px 12px rgba(255, 190, 80, 0.35);
     }
 
     .reveal-sub {
-      font-size: clamp(12px, 3.2vw, 14px);
-      font-weight: 700;
-      color: #7c4a1d;
-      margin-bottom: 6px;
+      font-size: clamp(13px, 3.6vw, 15px);
+      font-weight: 500;
+      color: #f6e7cf;
+      margin-bottom: 12px;
+      word-break: keep-all;
     }
 
     .reveal-brand {
-      font-size: 11.5px;
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px;
       font-weight: 700;
-      color: #b57a29;
-      letter-spacing: 1.5px;
-      border-top: 1px solid rgba(181, 122, 41, 0.35);
-      padding-top: 5px;
-      width: 75%;
+      color: #f0c66c;
+      letter-spacing: 1.8px;
+      border-top: 1px solid rgba(240, 198, 108, 0.4);
+      padding-top: 9px;
+      width: 72%;
     }
 
     .stage-caption {
       text-align: center;
-      font-size: 12.5px;
-      color: #9e6b43;
-      margin-top: 10px;
+      font-size: 12px;
+      color: #b7c2d6;
+      margin-top: 8px;
       font-weight: 500;
     }
 
-    /* 본문 인사말 */
+    /* 본문 인사말 (간결하고 단정하게 배치해 애니메이션 비중 강조) */
     .message-box {
-      padding: 20px 26px 28px;
+      padding: 18px 20px 22px;
       text-align: center;
-    }
-
-    .catchphrase {
-      display: inline-block;
-      font-size: 15px;
-      font-weight: 700;
-      color: #c2352c;
-      background: #fff0e6;
-      padding: 6px 14px;
-      border-radius: 10px;
-      margin-bottom: 18px;
+      background: linear-gradient(180deg, #101b33 0%, #15213c 100%);
     }
 
     .greeting-text {
-      font-size: 15px;
-      line-height: 1.85;
-      color: #3d312c;
+      font-size: clamp(14.5px, 3.8vw, 15.5px);
+      line-height: 1.9;
+      color: #f2ede4;
       word-break: keep-all;
-      margin-bottom: 24px;
+      margin-bottom: 18px;
     }
 
     .greeting-text strong {
-      color: #b8292f;
+      color: #ffd57a;
       font-weight: 700;
     }
 
     .divider {
-      width: 48px;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, #d4a056, transparent);
-      margin: 0 auto 20px;
+      width: 52px;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, #e6b85c, transparent);
+      margin: 0 auto 14px;
     }
 
     .signature {
       font-family: 'Noto Serif KR', serif;
-      font-size: 16px;
+      font-size: 16.5px;
       font-weight: 700;
-      color: #2c221e;
-      letter-spacing: 0.5px;
-    }
-
-    .signature span {
-      display: block;
-      font-family: 'Noto Sans KR', sans-serif;
-      font-size: 12px;
-      font-weight: 500;
-      color: #8c7a6b;
-      margin-bottom: 4px;
+      color: #ffe5a3;
+      letter-spacing: 0.8px;
     }
 
     .replay-btn {
       margin-top: 16px;
-      background: #fff8ec;
-      border: 1px solid #d4a056;
-      color: #8c5a2b;
-      padding: 8px 16px;
+      background: rgba(230, 188, 102, 0.14);
+      border: 1px solid rgba(230, 188, 102, 0.6);
+      color: #ffe4a3;
+      padding: 7px 15px;
       border-radius: 999px;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
       touch-action: manipulation;
@@ -287,34 +261,36 @@
     }
 
     .replay-btn:hover {
-      background: #ffedd0;
+      background: rgba(230, 188, 102, 0.25);
     }
 
     .share-area {
       width: 100%;
-      max-width: 460px;
-      margin-top: 6px;
+      max-width: 520px;
+      margin-top: 4px;
       text-align: center;
     }
 
     .share-btn {
       display: block;
-      margin: 20px auto;
-      padding: 12px 24px;
+      width: 100%;
+      max-width: 280px;
+      margin: 18px auto 8px;
+      padding: 13px 24px;
       background: #FEE500;
       color: #191919;
       border: none;
-      border-radius: 8px;
-      font-weight: bold;
+      border-radius: 10px;
+      font-weight: 700;
       font-size: 16px;
       cursor: pointer;
       touch-action: manipulation;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
     }
 
     .footer-note {
       font-size: 12px;
-      color: #7d5b44;
-      margin-top: 6px;
+      color: #9aa7bf;
     }
   </style>
 
@@ -327,195 +303,381 @@
 
   <main class="card-container">
     <header class="top-banner">
-      <div class="top-badge">2027 JEONGMI-NYEON</div>
       <h1 class="top-title">정미년 새해 복 많이 받으세요</h1>
     </header>
 
-    <!-- 내장 애니메이션 영역 (외부 GIF 파일 불필요) -->
+    <!-- 내장 애니메이션 무대 (첨부 GIF 장면 구현) -->
     <section class="stage-wrapper">
-      <div id="animStage" class="anim-stage" onclick="playAnimation()" title="클릭하면 애니메이션이 다시 재생됩니다">
-        <svg class="stage-svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" aria-label="덕산테코피아 복주머니 홈런 애니메이션">
+      <div id="animStage" class="anim-stage" onclick="playAnimation()" title="화면을 누르면 애니메이션이 다시 재생됩니다">
+        <svg class="stage-svg" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" aria-label="2027 정미년 보름달 붉은 양 홈런 애니메이션">
           <defs>
-            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#f8b27a" />
-              <stop offset="45%" stop-color="#ffe2a8" />
-              <stop offset="78%" stop-color="#fff4d2" />
-              <stop offset="100%" stop-color="#f5b378" />
+            <!-- 밤하늘 그라데이션 -->
+            <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#050b16" />
+              <stop offset="46%" stop-color="#0f1f3a" />
+              <stop offset="82%" stop-color="#192c4d" />
+              <stop offset="100%" stop-color="#09111f" />
             </linearGradient>
-            <radialGradient id="sunGlow" cx="28%" cy="56%" r="48%">
-              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
-              <stop offset="28%" stop-color="#fff0a8" stop-opacity="0.85" />
-              <stop offset="65%" stop-color="#ffb260" stop-opacity="0.35" />
-              <stop offset="100%" stop-color="#ffb260" stop-opacity="0" />
+
+            <!-- 보름달 빛 번짐 -->
+            <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92" />
+              <stop offset="28%" stop-color="#dbe8ff" stop-opacity="0.45" />
+              <stop offset="65%" stop-color="#87a6dc" stop-opacity="0.14" />
+              <stop offset="100%" stop-color="#87a6dc" stop-opacity="0" />
             </radialGradient>
-            <radialGradient id="pouchRed" cx="40%" cy="35%" r="65%">
-              <stop offset="0%" stop-color="#f04a32" />
-              <stop offset="65%" stop-color="#d42b23" />
-              <stop offset="100%" stop-color="#a81d18" />
+
+            <!-- 보름달 표면 -->
+            <radialGradient id="moonFace" cx="42%" cy="38%" r="60%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="68%" stop-color="#e3ebf7" />
+              <stop offset="100%" stop-color="#b7c8df" />
             </radialGradient>
-            <clipPath id="pouchBottomClip">
-              <ellipse cx="215" cy="176" rx="68" ry="60" />
+
+            <!-- 한옥 지붕 그라데이션 -->
+            <linearGradient id="roofDark" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1f2d45" />
+              <stop offset="100%" stop-color="#090f1b" />
+            </linearGradient>
+
+            <!-- 하단 안개 -->
+            <linearGradient id="mistBottom" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#070d19" stop-opacity="0" />
+              <stop offset="100%" stop-color="#070d19" stop-opacity="0.92" />
+            </linearGradient>
+
+            <!-- 구슬 클립 -->
+            <clipPath id="orbClip">
+              <circle cx="224" cy="198" r="78" />
             </clipPath>
+
+            <!-- 구슬 입체 음영 -->
+            <radialGradient id="orbShade" cx="38%" cy="32%" r="68%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+              <stop offset="45%" stop-color="#ffffff" stop-opacity="0" />
+              <stop offset="82%" stop-color="#0a1020" stop-opacity="0.24" />
+              <stop offset="100%" stop-color="#040812" stop-opacity="0.52" />
+            </radialGradient>
+
+            <!-- 붉은 양 털 그라데이션 -->
+            <radialGradient id="sheepWool" cx="38%" cy="32%" r="68%">
+              <stop offset="0%" stop-color="#ff6b63" />
+              <stop offset="55%" stop-color="#e0242e" />
+              <stop offset="100%" stop-color="#9c0f1b" />
+            </radialGradient>
+
+            <!-- 황금 뿔 & 구름 -->
+            <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff4b5" />
+              <stop offset="45%" stop-color="#eab332" />
+              <stop offset="100%" stop-color="#99610b" />
+            </linearGradient>
+
+            <!-- 야구 방망이 나무 질감 -->
             <linearGradient id="batWood" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#7c471f" />
-              <stop offset="28%" stop-color="#d89b5a" />
-              <stop offset="52%" stop-color="#f4c78a" />
-              <stop offset="78%" stop-color="#b56f34" />
-              <stop offset="100%" stop-color="#693916" />
+              <stop offset="0%" stop-color="#643312" />
+              <stop offset="28%" stop-color="#c97d36" />
+              <stop offset="52%" stop-color="#f7c882" />
+              <stop offset="76%" stop-color="#b16122" />
+              <stop offset="100%" stop-color="#53280d" />
+            </linearGradient>
+
+            <!-- 야구 방망이 황금 문양 -->
+            <linearGradient id="batGold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffe799" />
+              <stop offset="50%" stop-color="#d49622" />
+              <stop offset="100%" stop-color="#6e4406" />
             </linearGradient>
           </defs>
 
-          <!-- 배경 하늘 + 일출 -->
-          <rect width="480" height="300" fill="url(#skyGrad)" />
-          <rect width="480" height="300" fill="url(#sunGlow)" />
-          <circle cx="132" cy="168" r="36" fill="#fffdf0" opacity="0.9" />
+          <!-- 밤하늘 -->
+          <rect width="480" height="360" fill="url(#nightSky)" />
 
-          <!-- 먼 산 실루엣 -->
-          <path d="M0,235 Q90,192 185,222 T365,205 T480,228 L480,300 L0,300 Z" fill="#d99a6c" opacity="0.45" />
-          <path d="M0,252 Q125,215 245,244 T480,230 L480,300 L0,300 Z" fill="#b47147" opacity="0.42" />
-
-          <!-- 한옥 기와지붕 실루엣 -->
-          <g fill="#453023">
-            <path d="M0,270 Q75,245 110,218 Q240,242 370,218 Q405,245 480,270 L480,300 L0,300 Z" />
-            <path d="M102,217 Q240,238 378,217 L375,225 Q240,245 105,225 Z" fill="#5e4332" />
-          </g>
-          <g stroke="#2c1d14" stroke-width="2" opacity="0.45">
-            <line x1="145" y1="228" x2="120" y2="300" />
-            <line x1="185" y1="232" x2="170" y2="300" />
-            <line x1="225" y1="235" x2="220" y2="300" />
-            <line x1="265" y1="235" x2="270" y2="300" />
-            <line x1="305" y1="232" x2="320" y2="300" />
-            <line x1="345" y1="228" x2="370" y2="300" />
+          <!-- 은은한 배경 별빛 -->
+          <g fill="#ffffff" opacity="0.55">
+            <circle cx="42" cy="48" r="1.2" />
+            <circle cx="104" cy="96" r="1.4" />
+            <circle cx="152" cy="36" r="1.1" />
+            <circle cx="206" cy="72" r="1.3" />
+            <circle cx="262" cy="42" r="1.0" />
+            <circle cx="412" cy="52" r="1.3" />
+            <circle cx="448" cy="112" r="1.1" />
+            <circle cx="76" cy="184" r="1.2" />
+            <circle cx="388" cy="164" r="1.3" />
+            <circle cx="456" cy="212" r="1.0" />
           </g>
 
-          <!-- 오색 복주머니 -->
-          <g id="pouchGroup">
-            <g fill="none" stroke="#c0241e" stroke-width="3.2" stroke-linecap="round">
-              <path d="M180,126 C135,102 122,135 162,146" />
-              <path d="M178,131 C124,115 118,150 158,153" />
-              <path d="M170,138 L126,174" />
-              <path d="M170,141 L138,186" />
-
-              <path d="M250,126 C295,102 308,135 268,146" />
-              <path d="M252,131 C306,115 312,150 272,153" />
-              <path d="M260,138 L304,174" />
-              <path d="M260,141 L292,186" />
-            </g>
-            <g fill="#b51f1a">
-              <rect x="115" y="170" width="14" height="8" rx="1.5" transform="rotate(-38 122 174)" />
-              <rect x="128" y="182" width="14" height="8" rx="1.5" transform="rotate(-48 135 186)" />
-              <rect x="301" y="170" width="14" height="8" rx="1.5" transform="rotate(38 308 174)" />
-              <rect x="288" y="182" width="14" height="8" rx="1.5" transform="rotate(48 295 186)" />
-            </g>
-
-            <path d="M176,128 Q166,108 184,104 Q198,95 215,104 Q232,95 246,104 Q264,108 254,128 Z" fill="url(#pouchRed)" />
-
-            <g clip-path="url(#pouchBottomClip)">
-              <rect x="145" y="182" width="29" height="65" fill="#e5629a" />
-              <rect x="174" y="182" width="27" height="65" fill="#63ace5" />
-              <rect x="201" y="182" width="28" height="65" fill="#f7e23c" />
-              <rect x="229" y="182" width="27" height="65" fill="#6cc782" />
-              <rect x="256" y="182" width="30" height="65" fill="#ba86d9" />
-            </g>
-
-            <path d="M176,128 C154,145 147,168 148,187 Q215,204 282,187 C283,168 276,145 254,128 Z" fill="url(#pouchRed)" />
-            <path d="M175,129 Q215,135 255,129" fill="none" stroke="#a61914" stroke-width="3" />
-
-            <text x="215" y="177" text-anchor="middle" font-family="'Noto Serif KR', serif" font-size="44" font-weight="700" fill="#ffe67a" stroke="#c88d24" stroke-width="0.8">福</text>
+          <!-- 보름달 -->
+          <circle cx="312" cy="74" r="96" fill="url(#moonHalo)" />
+          <circle cx="312" cy="74" r="36" fill="url(#moonFace)" />
+          <g fill="#9fb2cc" opacity="0.22">
+            <circle cx="299" cy="66" r="7" />
+            <circle cx="322" cy="82" r="9" />
+            <circle cx="316" cy="57" r="5" />
+            <circle cx="301" cy="88" r="4.5" />
           </g>
 
-          <!-- 덕산테코피아 야구 방망이 -->
-          <g transform="translate(375, 255)">
+          <!-- 하단 중앙 한옥 기와지붕 -->
+          <g>
+            <path d="M0,262 Q120,238 240,248 Q360,238 480,262 L480,360 L0,360 Z" fill="url(#roofDark)" />
+            <path d="M22,257 Q120,238 240,246 Q360,238 458,257" fill="none" stroke="#4d688f" stroke-width="2" opacity="0.45" />
+            <!-- 기와 골 라인 -->
+            <g stroke="#060a14" stroke-width="3" opacity="0.65">
+              <line x1="40" y1="258" x2="10" y2="360" />
+              <line x1="78" y1="252" x2="54" y2="360" />
+              <line x1="118" y1="248" x2="100" y2="360" />
+              <line x1="158" y1="246" x2="148" y2="360" />
+              <line x1="198" y1="246" x2="196" y2="360" />
+              <line x1="240" y1="247" x2="240" y2="360" />
+              <line x1="282" y1="246" x2="284" y2="360" />
+              <line x1="322" y1="246" x2="332" y2="360" />
+              <line x1="362" y1="248" x2="380" y2="360" />
+              <line x1="402" y1="252" x2="426" y2="360" />
+              <line x1="440" y1="258" x2="470" y2="360" />
+            </g>
+            <!-- 기와 하이라이트 -->
+            <g stroke="#3d557a" stroke-width="1.2" opacity="0.32">
+              <line x1="80" y1="254" x2="58" y2="360" />
+              <line x1="160" y1="248" x2="152" y2="360" />
+              <line x1="242" y1="249" x2="242" y2="360" />
+              <line x1="324" y1="248" x2="335" y2="360" />
+              <line x1="404" y1="254" x2="429" y2="360" />
+            </g>
+          </g>
+
+          <!-- 좌측 상단 처마 + 풍경 -->
+          <g fill="#0c1526">
+            <path d="M0,0 L166,0 Q138,44 156,82 Q82,92 0,136 Z" />
+            <path d="M0,136 Q82,92 156,82" fill="none" stroke="#3c5578" stroke-width="2" opacity="0.4" />
+            <!-- 기와 골 -->
+            <g stroke="#1f304a" stroke-width="2.2" opacity="0.65">
+              <line x1="38" y1="0" x2="26" y2="118" />
+              <line x1="74" y1="0" x2="66" y2="100" />
+              <line x1="110" y1="0" x2="106" y2="88" />
+              <line x1="142" y1="0" x2="144" y2="82" />
+            </g>
+            <!-- 풍경(종) -->
+            <line x1="104" y1="90" x2="104" y2="122" stroke="#5c7291" stroke-width="1.4" />
+            <path d="M97,124 L111,124 L114,142 L94,142 Z" fill="#162338" stroke="#344a6b" stroke-width="1" />
+            <line x1="104" y1="142" x2="104" y2="156" stroke="#5c7291" stroke-width="1.1" />
+            <polygon points="104,156 97,168 111,168" fill="#1b2b44" />
+          </g>
+
+          <!-- 우측 상단 처마 + 풍경 -->
+          <g fill="#0c1526">
+            <path d="M480,0 L328,0 Q350,42 336,78 Q402,88 480,130 Z" />
+            <path d="M480,130 Q402,88 336,78" fill="none" stroke="#3c5578" stroke-width="2" opacity="0.4" />
+            <g stroke="#1f304a" stroke-width="2.2" opacity="0.65">
+              <line x1="442" y1="0" x2="452" y2="114" />
+              <line x1="406" y1="0" x2="414" y2="96" />
+              <line x1="370" y1="0" x2="374" y2="84" />
+            </g>
+            <line x1="388" y1="86" x2="388" y2="116" stroke="#5c7291" stroke-width="1.4" />
+            <path d="M382,118 L394,118 L397,134 L379,134 Z" fill="#162338" stroke="#344a6b" stroke-width="1" />
+            <line x1="388" y1="134" x2="388" y2="147" stroke="#5c7291" stroke-width="1.1" />
+            <polygon points="388,147 382,158 394,158" fill="#1b2b44" />
+          </g>
+
+          <!-- 하단 안개 레이어 -->
+          <rect x="0" y="255" width="480" height="105" fill="url(#mistBottom)" />
+
+          <!-- 중앙 오색 구슬 + 붉은 양 (JS로 직접 제어) -->
+          <g id="orbGroup">
+            <!-- 은은한 구슬 후광 -->
+            <circle cx="224" cy="198" r="88" fill="#89a8e0" opacity="0.14" />
+
+            <g clip-path="url(#orbClip)">
+              <!-- 기본 백색 바탕 -->
+              <rect x="142" y="116" width="164" height="164" fill="#f4f2ec" />
+
+              <!-- 좌우 오색(초록/파랑) 곡선 띠 -->
+              <path d="M138,116 L170,116 Q156,198 170,280 L138,280 Z" fill="#1e5fa6" />
+              <path d="M138,116 L156,116 Q142,198 156,280 L138,280 Z" fill="#2c8c50" />
+
+              <path d="M310,116 L278,116 Q292,198 278,280 L310,280 Z" fill="#1e5fa6" />
+              <path d="M310,116 L292,116 Q306,198 292,280 L310,280 Z" fill="#2c8c50" />
+
+              <!-- 상단·하단 붉은 띠 -->
+              <path d="M142,116 L306,116 L306,144 Q224,132 142,144 Z" fill="#d93232" />
+              <path d="M142,126 Q224,116 306,126 L306,133 Q224,123 142,133 Z" fill="#f2b830" opacity="0.55" />
+              <path d="M142,253 Q224,265 306,253 L306,280 L142,280 Z" fill="#bd2426" />
+
+              <!-- 좌·우 금구름 문양 -->
+              <g fill="url(#goldGrad)" stroke="#7c4e09" stroke-width="0.8">
+                <path d="M164,232 C164,226 173,226 175,230 C178,225 189,225 190,231 C195,231 196,238 190,239 L167,239 C162,239 161,233 164,232 Z" />
+                <path d="M258,167 C258,161 267,161 269,165 C272,160 282,160 283,166 C288,166 289,173 283,174 L261,174 C256,174 255,168 258,167 Z" />
+                <path d="M261,230 C261,226 268,226 270,229 C272,226 279,226 280,230 C284,230 284,235 280,236 L263,236 C259,236 258,231 261,230 Z" />
+              </g>
+
+              <!-- 귀여운 붉은 양 -->
+              <g id="sheep">
+                <!-- 네 다리 & 검은 발굽 -->
+                <g stroke="#2a1d19" stroke-linecap="round" stroke-width="6">
+                  <line x1="205" y1="224" x2="200" y2="241" />
+                  <line x1="217" y1="228" x2="215" y2="245" />
+                  <line x1="241" y1="227" x2="243" y2="245" />
+                  <line x1="254" y1="223" x2="259" y2="240" />
+                </g>
+                <g stroke="#f0bda6" stroke-linecap="round" stroke-width="4.2">
+                  <line x1="205" y1="224" x2="202" y2="236" />
+                  <line x1="217" y1="228" x2="216" y2="239" />
+                  <line x1="241" y1="227" x2="242" y2="239" />
+                  <line x1="254" y1="223" x2="257" y2="235" />
+                </g>
+
+                <!-- 붉은 꼬리 -->
+                <circle cx="268" cy="197" r="9.5" fill="url(#sheepWool)" stroke="#8c0d17" stroke-width="0.9" />
+
+                <!-- 몽글몽글 붉은 양털 몸통 -->
+                <path d="M196,192 C192,180 205,172 217,178 C224,170 241,170 247,179 C259,176 268,187 265,199 C272,208 266,223 255,224 C249,235 233,237 224,230 C214,236 198,231 196,220 C186,214 187,199 196,192 Z"
+                      fill="url(#sheepWool)" stroke="#8f0d17" stroke-width="1.2" />
+
+                <!-- 양털 곱슬 질감 하이라이트 -->
+                <g fill="none" stroke="#ff9d91" stroke-width="1.6" stroke-linecap="round" opacity="0.72">
+                  <path d="M214,193 C218,189 224,192 221,197 C219,200 214,199 214,195" />
+                  <path d="M232,189 C237,185 244,189 240,195 C237,198 231,196 232,191" />
+                  <path d="M248,197 C253,194 259,199 255,204 C252,207 247,205 248,200" />
+                  <path d="M206,208 C211,204 217,209 213,214 C210,217 205,215 206,210" />
+                  <path d="M225,208 C231,204 238,209 234,215 C230,219 224,216 225,210" />
+                  <path d="M242,213 C247,210 253,214 250,219 C247,222 241,220 242,215" />
+                </g>
+
+                <!-- 뒤쪽 황금 뿔 -->
+                <path d="M211,173 C224,160 237,172 230,185 C225,193 214,191 215,183 C216,178 221,178 222,181"
+                      fill="none" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round" />
+                <path d="M211,173 C224,160 237,172 230,185 C225,193 214,191 215,183"
+                      fill="none" stroke="#8f5a0a" stroke-width="0.9" stroke-linecap="round" />
+
+                <!-- 머리 위 붉은 털 방울 -->
+                <path d="M185,175 C185,164 196,159 204,165 C212,162 220,169 215,179 L185,180 Z"
+                      fill="url(#sheepWool)" stroke="#8c0d17" stroke-width="1" />
+
+                <!-- 귀여운 살구빛 얼굴 -->
+                <ellipse cx="197" cy="187" rx="18" ry="15.5" fill="#ffe2d4" stroke="#dfa792" stroke-width="1" />
+                <!-- 볼터치 -->
+                <ellipse cx="187" cy="191" rx="3.4" ry="2.1" fill="#ff9e9e" opacity="0.7" />
+                <ellipse cx="206" cy="191" rx="3.4" ry="2.1" fill="#ff9e9e" opacity="0.7" />
+                <!-- 눈 -->
+                <circle cx="191" cy="185" r="2.5" fill="#231815" />
+                <circle cx="190.2" cy="184.2" r="0.8" fill="#ffffff" />
+                <circle cx="203" cy="185" r="2.5" fill="#231815" />
+                <circle cx="202.2" cy="184.2" r="0.8" fill="#ffffff" />
+                <!-- 코 & 미소 -->
+                <ellipse cx="197" cy="190" rx="2" ry="1.4" fill="#d96b6b" />
+                <path d="M193,193.5 Q197,196.8 201,193.5" fill="none" stroke="#5e2d25" stroke-width="1.3" stroke-linecap="round" />
+
+                <!-- 앞쪽 황금 뿔 -->
+                <path d="M189,174 C174,162 165,176 173,189 C179,197 190,193 188,185 C186,180 181,180 180,183"
+                      fill="none" stroke="url(#goldGrad)" stroke-width="8.5" stroke-linecap="round" />
+                <path d="M189,174 C174,162 165,176 173,189 C179,197 190,193 188,185"
+                      fill="none" stroke="#8f5a0a" stroke-width="0.9" stroke-linecap="round" />
+                <path d="M183,169 L179,175 M176,174 L172,180 M174,183 L179,186"
+                      stroke="#fff3bc" stroke-width="1.1" stroke-linecap="round" opacity="0.7" />
+              </g>
+
+              <!-- 구슬 입체 음영 & 유리 광택 -->
+              <circle cx="224" cy="198" r="78" fill="url(#orbShade)" />
+              <ellipse cx="196" cy="150" rx="26" ry="12" transform="rotate(-24 196 150)" fill="#ffffff" opacity="0.28" />
+            </g>
+
+            <!-- 구슬 외곽 테두리 -->
+            <circle cx="224" cy="198" r="78" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.4" />
+          </g>
+
+          <!-- 황금·흑색 문양 야구 방망이 (JS 회전 제어) -->
+          <g transform="translate(432, 320)">
             <g id="batSwing" transform="rotate(-20)">
-              <path d="M -8,0 L 8,0 L 6,-10 L 6,-72 L 15,-145 C 17,-180 15,-215 0,-218 C -15,-215 -17,-180 -15,-145 L -6,-72 L -6,-10 Z"
-                    fill="url(#batWood)" stroke="#5c3214" stroke-width="1.5" />
-              <ellipse cx="0" cy="0" rx="10" ry="4.5" fill="#5c3214" />
-              <rect x="-6.5" y="-58" width="13" height="48" rx="2" fill="#2c2420" opacity="0.85" />
-              <line x1="-6.5" y1="-48" x2="6.5" y2="-44" stroke="#4f433d" stroke-width="1.5" />
-              <line x1="-6.5" y1="-36" x2="6.5" y2="-32" stroke="#4f433d" stroke-width="1.5" />
-              <line x1="-6.5" y1="-24" x2="6.5" y2="-20" stroke="#4f433d" stroke-width="1.5" />
-              <path d="M -2,-80 L -6,-195" stroke="#fff2d6" stroke-width="2.5" stroke-linecap="round" opacity="0.45" />
-              <text x="0" y="-154" text-anchor="middle" dominant-baseline="middle"
-                    transform="rotate(90, 0, -154)"
-                    font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="900"
-                    letter-spacing="1.2" fill="#3a1c0a" stroke="#f7d59c" stroke-width="0.4">
-                덕산테코피아
-              </text>
+              <!-- 방망이 본체 -->
+              <path d="M -9,0 L 9,0 L 7,-12 L 7,-76 L 18,-154 C 21,-192 18,-230 0,-234 C -18,-230 -21,-192 -18,-154 L -7,-76 L -7,-12 Z"
+                    fill="url(#batWood)" stroke="#4a240b" stroke-width="1.6" />
+              <!-- 손잡이 노브 & 그립 -->
+              <ellipse cx="0" cy="0" rx="11.5" ry="5" fill="#2b1910" />
+              <rect x="-7.5" y="-66" width="15" height="54" rx="2" fill="#231c1a" opacity="0.92" />
+              <line x1="-7.5" y1="-54" x2="7.5" y2="-49" stroke="#574a44" stroke-width="1.6" />
+              <line x1="-7.5" y1="-40" x2="7.5" y2="-35" stroke="#574a44" stroke-width="1.6" />
+              <line x1="-7.5" y1="-26" x2="7.5" y2="-21" stroke="#574a44" stroke-width="1.6" />
+
+              <!-- 황금·흑색 전통 문양 장식 (배럴) -->
+              <path d="M -16,-142 Q 0,-135 16,-142" fill="none" stroke="#1f1712" stroke-width="4" />
+              <path d="M -16,-142 Q 0,-135 16,-142" fill="none" stroke="url(#batGold)" stroke-width="1.6" />
+              <path d="M -17,-156 C -8,-168 10,-166 13,-178 C 16,-190 -11,-194 -9,-206 C -7,-216 9,-216 11,-222"
+                    fill="none" stroke="#241509" stroke-width="5.2" stroke-linecap="round" opacity="0.72" />
+              <path d="M -15,-156 C -6,-168 10,-166 12,-178 C 14,-190 -10,-194 -8,-206 C -6,-215 8,-215 10,-221"
+                    fill="none" stroke="url(#batGold)" stroke-width="2.1" stroke-linecap="round" />
+              <circle cx="0" cy="-178" r="5" fill="url(#batGold)" stroke="#241509" stroke-width="1" />
+              <polygon points="0,-124 7,-115 0,-106 -7,-115" fill="#f7d794" opacity="0.5" />
+
+              <!-- 광택 하이라이트 -->
+              <path d="M -4,-88 L -8,-216" stroke="#fff4d6" stroke-width="3" stroke-linecap="round" opacity="0.38" />
             </g>
           </g>
         </svg>
 
-        <!-- 폭죽/꽃가루 캔버스 -->
+        <!-- 눈송이 & 폭죽·꽃가루 캔버스 -->
         <canvas id="fxCanvas" class="fx-canvas"></canvas>
 
         <!-- 타격 섬광 -->
         <div id="impactFlash" class="impact-flash"></div>
 
-        <!-- 복주머니가 터진 뒤 나타나는 연하장 카드 -->
+        <!-- 복주머니/양 구슬이 터진 뒤 나타나는 연하장 카드 -->
         <div id="revealCard" class="reveal-card">
-          <span class="reveal-pill">2027 丁未年 · 새해 복 홈런</span>
+          <span class="reveal-pill">2027 丁未年</span>
           <div class="reveal-main">새해 복 많이 받으세요!</div>
-          <div class="reveal-sub">올해도 복이 만루홈런처럼 팡팡!</div>
+          <div class="reveal-sub">붉은 해처럼 환하게 빛나는 한 해 되십시오</div>
           <div class="reveal-brand">덕산테코피아</div>
         </div>
       </div>
 
-      <p class="stage-caption">⚾ 화면을 누르면 복주머니 홈런을 다시 볼 수 있어요!</p>
+      <p class="stage-caption">화면을 누르면 애니메이션을 다시 볼 수 있어요</p>
     </section>
 
     <section class="message-box">
-      <div class="catchphrase">“올해도 만루 홈런처럼 복이 팡팡 터지시길!”</div>
-
       <p class="greeting-text">
-        지난 한 해 보내주신 따뜻한 성원과 믿음에<br />
-        깊이 감사드립니다.<br /><br />
-        희망찬 <strong>2027년 정미년(丁未年)</strong> 새해,<br />
-        붉은 일출의 힘찬 기운을 담아<br />
-        시원한 홈런 한 방처럼 막힘없이 뻗어 나가는<br />
-        한 해가 되시기를 기원합니다.<br /><br />
-        가정과 일터에 늘 건강과 웃음이 가득하시길 바라며,<br />
-        새해에도 변함없는 신뢰로 보답하겠습니다.
+        지난 한 해 든든한 동행에 깊이 감사드립니다.<br />
+        <strong>2027년 정미년(丁未年)</strong>, 붉은 해처럼 환하게 빛나고<br />
+        뜻하시는 모든 곳에 기분 좋은 행운이 머무는 한 해 되십시오.
       </p>
 
       <div class="divider"></div>
 
-      <div class="signature">
-        <span>2027년 새해 아침</span>
-        덕산테코피아 드림
-      </div>
+      <div class="signature">덕산테코피아 드림</div>
 
       <button type="button" class="replay-btn" onclick="playAnimation()">
-        🔄 복주머니 홈런 다시 보기
+        애니메이션 다시 보기
       </button>
     </section>
   </main>
 
   <div class="share-area">
-    <!-- ② 카카오톡 보내기 버튼 -->
     <button type="button" class="share-btn" onclick="sendNewYearCard()">
       카카오톡으로 연하장 보내기
     </button>
     <p class="footer-note">버튼을 눌러 소중한 분들께 새해 인사를 전해 보세요.</p>
   </div>
 
-  <!-- 애니메이션 및 폭죽 스크립트 (PC·모바일·카카오톡 인앱 호환) -->
+  <!-- 눈송이 + 타격 애니메이션 + 폭죽 스크립트 (PC·모바일·카카오톡 인앱 호환) -->
   <script>
     const stage = document.getElementById('animStage');
-    const pouchGroup = document.getElementById('pouchGroup');
+    const orbGroup = document.getElementById('orbGroup');
     const batSwing = document.getElementById('batSwing');
     const flash = document.getElementById('impactFlash');
     const revealCard = document.getElementById('revealCard');
     const canvas = document.getElementById('fxCanvas');
     const ctx = canvas.getContext('2d');
 
-    const DURATION = 3600;
-    let particles = [];
-    let sceneRafId = null;
-    let fxRafId = null;
+    const DURATION = 3800;
+    let stageW = 480;
+    let stageH = 360;
+    let snowflakes = [];
+    let burstParticles = [];
+    let shockwave = null;
+
+    let animPlaying = false;
     let animStart = null;
     let impactDone = false;
     let cardDone = false;
     let hasAutoPlayed = false;
+    let mainRafId = null;
 
     function lerp(a, b, p) {
       return a + (b - a) * p;
@@ -536,186 +698,249 @@
     function resizeCanvas() {
       const rect = stage.getBoundingClientRect();
       if (rect.width === 0 || rect.height === 0) return false;
+      stageW = rect.width;
+      stageH = rect.height;
       const dpr = window.devicePixelRatio || 1;
-      canvas.width = rect.width * dpr;
-      canvas.height = rect.height * dpr;
+      canvas.width = stageW * dpr;
+      canvas.height = stageH * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       return true;
     }
 
-    window.addEventListener('resize', resizeCanvas);
+    function initSnow() {
+      snowflakes = [];
+      for (let i = 0; i < 42; i++) {
+        snowflakes.push({
+          x: Math.random() * stageW,
+          y: Math.random() * stageH,
+          r: 1.0 + Math.random() * 2.4,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: 0.45 + Math.random() * 0.9,
+          alpha: 0.35 + Math.random() * 0.55
+        });
+      }
+    }
 
     function spawnBurst() {
-      if (!resizeCanvas()) return;
-      const rect = stage.getBoundingClientRect();
-      const cx = rect.width * 0.45;
-      const cy = rect.height * 0.56;
-      const colors = ['#ff3b30', '#ffcc00', '#ff9500', '#34c759', '#5ac8fa', '#af52de', '#ff2d55', '#fff6b7'];
+      const cx = stageW * (224 / 480);
+      const cy = stageH * (198 / 360);
+      const colors = ['#ffe680', '#ff5252', '#ffd166', '#ffffff', '#ff9f1c', '#4cc9f0', '#e63946', '#fff3b0'];
 
-      particles = [];
-      for (let i = 0; i < 85; i++) {
+      shockwave = {
+        x: cx,
+        y: cy,
+        r: 16,
+        alpha: 0.95
+      };
+
+      burstParticles = [];
+      for (let i = 0; i < 95; i++) {
         const angle = Math.random() * Math.PI * 2;
-        const speed = 2.2 + Math.random() * 6.8;
-        particles.push({
+        const speed = 2.4 + Math.random() * 7.2;
+        burstParticles.push({
           x: cx,
           y: cy,
           vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed - 1.8,
-          size: 3 + Math.random() * 5.5,
+          vy: Math.sin(angle) * speed - 1.6,
+          size: 3 + Math.random() * 5.8,
           color: colors[Math.floor(Math.random() * colors.length)],
           alpha: 1,
-          gravity: 0.13 + Math.random() * 0.06,
+          gravity: 0.12 + Math.random() * 0.06,
           rotation: Math.random() * Math.PI * 2,
           rotSpeed: (Math.random() - 0.5) * 0.25,
-          shape: Math.random() > 0.45 ? 'rect' : 'circle'
+          shape: Math.random() > 0.4 ? 'rect' : 'circle'
         });
       }
-      animateParticles();
     }
 
-    function animateParticles() {
-      const rect = stage.getBoundingClientRect();
-      ctx.clearRect(0, 0, rect.width, rect.height);
-
-      let alive = false;
-      for (const p of particles) {
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += p.gravity;
-        p.vx *= 0.985;
-        p.rotation += p.rotSpeed;
-        p.alpha -= 0.011;
-
-        if (p.alpha > 0) {
-          alive = true;
-          ctx.save();
-          ctx.globalAlpha = Math.max(0, p.alpha);
-          ctx.translate(p.x, p.y);
-          ctx.rotate(p.rotation);
-          ctx.fillStyle = p.color;
-          if (p.shape === 'rect') {
-            ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
-          } else {
-            ctx.beginPath();
-            ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
-            ctx.fill();
-          }
-          ctx.restore();
-        }
-      }
-
-      if (alive) {
-        fxRafId = requestAnimationFrame(animateParticles);
-      } else {
-        ctx.clearRect(0, 0, rect.width, rect.height);
-        fxRafId = null;
-      }
-    }
-
-    function stepScene(now) {
+    function updateScene(now) {
+      if (!animPlaying) return;
       if (animStart === null) animStart = now;
       const elapsed = Math.max(0, now - animStart);
       const t = Math.min(elapsed / DURATION, 1);
 
+      // 야구 방망이: 0~14% 백스윙 -> 14~30% 잠시 멈춤 -> 30~37% 풀스윙 -> 37~56% 퇴장
       let batDeg = -20;
       let batOp = 1;
-      if (t < 0.10) {
-        batDeg = lerp(-20, 14, easeOut(t / 0.10));
-      } else if (t < 0.28) {
-        batDeg = lerp(14, 18, (t - 0.10) / 0.18);
-      } else if (t < 0.36) {
-        batDeg = lerp(18, -62, easeIn((t - 0.28) / 0.08));
-      } else if (t < 0.44) {
-        batDeg = lerp(-62, -108, easeOut((t - 0.36) / 0.08));
+      if (t < 0.14) {
+        batDeg = lerp(-20, 10, easeOut(t / 0.14));
+      } else if (t < 0.30) {
+        batDeg = lerp(10, 13, (t - 0.14) / 0.16);
+      } else if (t < 0.37) {
+        batDeg = lerp(13, -60, easeIn((t - 0.30) / 0.07));
+      } else if (t < 0.45) {
+        batDeg = lerp(-60, -104, easeOut((t - 0.37) / 0.08));
       } else if (t < 0.56) {
-        const p = (t - 0.44) / 0.12;
-        batDeg = lerp(-108, -118, p);
+        const p = (t - 0.45) / 0.11;
+        batDeg = lerp(-104, -114, p);
         batOp = 1 - p;
       } else {
-        batDeg = -118;
+        batDeg = -114;
         batOp = 0;
       }
       batSwing.setAttribute('transform', 'rotate(' + batDeg.toFixed(2) + ')');
       batSwing.setAttribute('opacity', batOp.toFixed(2));
 
+      // 오색 구슬(붉은 양): 잔잔히 들썩 -> 타격 충격 -> 팡 터짐
       let ty = 0;
       let sx = 1;
       let sy = 1;
-      let pDeg = 0;
-      let pOp = 1;
+      let deg = 0;
+      let op = 1;
       if (t < 0.18) {
         const p = easeInOut(t / 0.18);
         ty = lerp(0, -6, p);
-        sx = sy = lerp(1, 1.03, p);
-      } else if (t < 0.33) {
-        const p = easeInOut((t - 0.18) / 0.15);
+        sx = sy = lerp(1, 1.025, p);
+      } else if (t < 0.34) {
+        const p = easeInOut((t - 0.18) / 0.16);
         ty = lerp(-6, 0, p);
-        sx = sy = lerp(1.03, 1, p);
-      } else if (t < 0.36) {
-        const p = (t - 0.33) / 0.03;
+        sx = sy = lerp(1.025, 1, p);
+      } else if (t < 0.37) {
+        const p = (t - 0.34) / 0.03;
         sx = lerp(1, 1.18, p);
         sy = lerp(1, 0.84, p);
-        pDeg = lerp(0, -8, p);
-      } else if (t < 0.41) {
-        const p = (t - 0.36) / 0.05;
-        sx = lerp(1.18, 1.45, p);
-        sy = lerp(0.84, 1.45, p);
-        pDeg = lerp(-8, 12, p);
-        pOp = 1 - p;
+        deg = lerp(0, -8, p);
+      } else if (t < 0.42) {
+        const p = (t - 0.37) / 0.05;
+        sx = lerp(1.18, 1.48, p);
+        sy = lerp(0.84, 1.48, p);
+        deg = lerp(-8, 12, p);
+        op = 1 - p;
       } else {
-        sx = sy = 1.45;
-        pDeg = 12;
-        pOp = 0;
+        sx = sy = 1.48;
+        deg = 12;
+        op = 0;
       }
-      pouchGroup.setAttribute(
+      orbGroup.setAttribute(
         'transform',
-        'translate(215, ' + (168 + ty).toFixed(2) + ') rotate(' + pDeg.toFixed(2) + ') scale(' + sx.toFixed(3) + ', ' + sy.toFixed(3) + ') translate(-215, -168)'
+        'translate(224, ' + (198 + ty).toFixed(2) + ') rotate(' + deg.toFixed(2) + ') scale(' + sx.toFixed(3) + ', ' + sy.toFixed(3) + ') translate(-224, -198)'
       );
-      pouchGroup.setAttribute('opacity', pOp.toFixed(2));
+      orbGroup.setAttribute('opacity', op.toFixed(2));
 
-      if (elapsed >= 1280 && !impactDone) {
+      // 타격 시점 (약 1.38초)
+      if (elapsed >= 1380 && !impactDone) {
         impactDone = true;
         stage.classList.add('shake');
         flash.classList.add('active');
         spawnBurst();
       }
 
-      if (elapsed >= 1620 && !cardDone) {
+      // 연하장 카드 팝업 (약 1.72초)
+      if (elapsed >= 1720 && !cardDone) {
         cardDone = true;
         revealCard.classList.add('show');
       }
 
-      if (t < 1 || !cardDone) {
-        sceneRafId = requestAnimationFrame(stepScene);
-      } else {
-        sceneRafId = null;
+      if (t >= 1 && cardDone) {
+        animPlaying = false;
       }
     }
 
-    function playAnimation() {
-      if (sceneRafId) cancelAnimationFrame(sceneRafId);
-      if (fxRafId) cancelAnimationFrame(fxRafId);
+    function renderLoop(now) {
+      ctx.clearRect(0, 0, stageW, stageH);
 
+      // 1) 눈송이 지속 낙하
+      for (const s of snowflakes) {
+        s.x += s.vx;
+        s.y += s.vy;
+        if (s.y > stageH + 4) {
+          s.y = -4;
+          s.x = Math.random() * stageW;
+        }
+        if (s.x < -4) s.x = stageW + 4;
+        if (s.x > stageW + 4) s.x = -4;
+
+        ctx.save();
+        ctx.globalAlpha = s.alpha;
+        ctx.fillStyle = '#ffffff';
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // 2) 충격파 링
+      if (shockwave && shockwave.alpha > 0) {
+        ctx.save();
+        ctx.globalAlpha = shockwave.alpha;
+        ctx.strokeStyle = '#ffe590';
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.arc(shockwave.x, shockwave.y, shockwave.r, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+        shockwave.r += 10;
+        shockwave.alpha -= 0.04;
+      }
+
+      // 3) 폭발 꽃가루
+      if (burstParticles.length > 0) {
+        const next = [];
+        for (const p of burstParticles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= 0.985;
+          p.rotation += p.rotSpeed;
+          p.alpha -= 0.011;
+
+          if (p.alpha > 0) {
+            next.push(p);
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.alpha);
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rotation);
+            ctx.fillStyle = p.color;
+            if (p.shape === 'rect') {
+              ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+            } else {
+              ctx.beginPath();
+              ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.restore();
+          }
+        }
+        burstParticles = next;
+      }
+
+      // 4) 장면 프레임 업데이트
+      updateScene(now);
+
+      mainRafId = requestAnimationFrame(renderLoop);
+    }
+
+    function playAnimation() {
       resizeCanvas();
-      const rect = stage.getBoundingClientRect();
-      ctx.clearRect(0, 0, rect.width, rect.height);
+      if (snowflakes.length === 0) initSnow();
 
       stage.classList.remove('shake');
       flash.classList.remove('active');
       revealCard.classList.remove('show');
+      shockwave = null;
+      burstParticles = [];
 
       batSwing.setAttribute('transform', 'rotate(-20)');
       batSwing.setAttribute('opacity', '1');
-      pouchGroup.setAttribute('transform', '');
-      pouchGroup.setAttribute('opacity', '1');
+      orbGroup.setAttribute('transform', '');
+      orbGroup.setAttribute('opacity', '1');
 
       void stage.offsetWidth;
 
       impactDone = false;
       cardDone = false;
       animStart = null;
-      sceneRafId = requestAnimationFrame(stepScene);
+      animPlaying = true;
+
+      if (!mainRafId) {
+        mainRafId = requestAnimationFrame(renderLoop);
+      }
     }
+
+    window.addEventListener('resize', () => {
+      resizeCanvas();
+      if (snowflakes.length === 0) initSnow();
+    });
 
     function autoPlayOnce() {
       if (hasAutoPlayed) return;
@@ -724,9 +949,9 @@
     }
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', () => setTimeout(autoPlayOnce, 120));
+      document.addEventListener('DOMContentLoaded', () => setTimeout(autoPlayOnce, 100));
     } else {
-      setTimeout(autoPlayOnce, 120);
+      setTimeout(autoPlayOnce, 100);
     }
 
     window.addEventListener('pageshow', (e) => {
@@ -734,7 +959,7 @@
     });
   </script>
 
-  <!-- 카카오톡 공유 스크립트 (실제 JavaScript 키 + /DSTP/ 반영 완료) -->
+  <!-- 카카오톡 공유 스크립트 -->
   <script>
     const KAKAO_JS_KEY = '53471f5b28582babfbc4dac49ec60755';
     const CARD_URL = 'https://kjinicap2-art.github.io/DSTP/';
@@ -760,7 +985,7 @@
       try {
         Kakao.Share.sendDefault({
           objectType: 'text',
-          text: '⚾ 2027년 정미년 새해 복 많이 받으세요!\n\n덕산테코피아가 날리는 복주머니 홈런 연하장이 도착했습니다. 아래 버튼을 눌러 열어보세요.',
+          text: '지난 한 해 든든한 동행에 깊이 감사드립니다.\n2027년 정미년(丁未年), 붉은 해처럼 환하게 빛나고 뜻하시는 모든 곳에 기분 좋은 행운이 머무는 한 해 되십시오.\n\n덕산테코피아 드림',
           link: {
             mobileWebUrl: CARD_URL,
             webUrl: CARD_URL
